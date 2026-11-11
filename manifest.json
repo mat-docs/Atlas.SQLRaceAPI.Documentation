@@ -1,6 +1,6 @@
 {
   "homepages": [],
-  "source_base_path": "C:/a/2/s/Mesl.SqlRace.DocFX",
+  "source_base_path": "C:/a/1/s/Mesl.SqlRace.DocFX",
   "xrefmap": "xrefmap.yml",
   "files": [
     {
@@ -236,7 +236,7 @@
       "output": {
         ".html": {
           "relative_path": "api/MESL.SqlRace.Domain.Collections.EventCollection.html",
-          "hash": "RFAbqhrEOL+GOSgj0M0P0Q=="
+          "hash": "kIO3bks1TsU0vqDfwWxjJA=="
         }
       },
       "is_incremental": false,
@@ -896,7 +896,7 @@
       "output": {
         ".html": {
           "relative_path": "api/MESL.SqlRace.Domain.Event.html",
-          "hash": "BAGRAsin+hjjkAwdl9MHrg=="
+          "hash": "x460FgBOd2qaO39y/3i/Ag=="
         }
       },
       "is_incremental": false,
@@ -940,11 +940,35 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "obj/api/MESL.SqlRace.Domain.Events.ISessionTransientEventService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MESL.SqlRace.Domain.Events.ISessionTransientEventService.html",
+          "hash": "O2suskcOXAWmnhC+cwpNkQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "obj/api/MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.html",
+          "hash": "45tks0qTLuIadCsww7Mzcg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "obj/api/MESL.SqlRace.Domain.Events.yml",
       "output": {
         ".html": {
           "relative_path": "api/MESL.SqlRace.Domain.Events.html",
-          "hash": "nul+LGD96371Jz7/7tG0mw=="
+          "hash": "vM5NuoGG9OkntHqNrpNp4A=="
         }
       },
       "is_incremental": false,
@@ -5972,7 +5996,7 @@
       "output": {
         ".html": {
           "relative_path": "api/toc.html",
-          "hash": "utja3O8DaJgImmvfOBLS9g=="
+          "hash": "7oGAARAfvCGakRiZgvGspQ=="
         }
       },
       "is_incremental": false,
@@ -6011,7 +6035,7 @@
         "ManagedReferenceDocumentProcessor": {
           "can_incremental": false,
           "incrementalPhase": "build",
-          "total_file_count": 492,
+          "total_file_count": 494,
           "skipped_file_count": 0
         },
         "ResourceDocumentProcessor": {

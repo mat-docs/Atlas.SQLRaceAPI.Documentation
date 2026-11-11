@@ -408,6 +408,33 @@ of the event definition to be used for converting data in the event.</p>
       </tr>
     </tbody>
   </table>
+  <a id="MESL_SqlRace_Domain_Event_IsTransient_" data-uid="MESL.SqlRace.Domain.Event.IsTransient*"></a>
+  <h4 id="MESL_SqlRace_Domain_Event_IsTransient" data-uid="MESL.SqlRace.Domain.Event.IsTransient">IsTransient</h4>
+  <div class="markdown level1 summary"><p>Gets a value indicating whether this instance is transient.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsTransient { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="MESL_SqlRace_Domain_Event_IsTransient_remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>Transient events are held in memory only and are not persisted to the session or exported.</p>
+</div>
   <a id="MESL_SqlRace_Domain_Event_Key_" data-uid="MESL.SqlRace.Domain.Event.Key*"></a>
   <h4 id="MESL_SqlRace_Domain_Event_Key" data-uid="MESL.SqlRace.Domain.Event.Key">Key</h4>
   <div class="markdown level1 summary"><p>Gets the Key.</p>
@@ -533,6 +560,75 @@ definition.</p>
   </table>
   <h3 id="methods">Methods
   </h3>
+  <a id="MESL_SqlRace_Domain_Event_CreateTransientEvent_" data-uid="MESL.SqlRace.Domain.Event.CreateTransientEvent*"></a>
+  <h4 id="MESL_SqlRace_Domain_Event_CreateTransientEvent_System_Int32_System_String_System_Int64_System_Collections_Generic_IEnumerable_System_Double__System_String_" data-uid="MESL.SqlRace.Domain.Event.CreateTransientEvent(System.Int32,System.String,System.Int64,System.Collections.Generic.IEnumerable{System.Double},System.String)">CreateTransientEvent(Int32, String, Int64, IEnumerable&lt;Double&gt;, String)</h4>
+  <div class="markdown level1 summary"><p>Creates a new instance of the <a class="xref" href="MESL.SqlRace.Domain.Event.html">Event</a> class to create a Transient Event.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Event CreateTransientEvent(int eventDefinitionKey, string groupName, long timeStamp, IEnumerable&lt;double&gt; rawData, string statusText = &quot;&quot;)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td><span class="parametername">eventDefinitionKey</span></td>
+        <td><p>The event definition key (i.e. as supplied by the client).</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><span class="parametername">groupName</span></td>
+        <td><p>Name of the group with which this event is associated.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Int64</span></td>
+        <td><span class="parametername">timeStamp</span></td>
+        <td><p>The time stamp.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IEnumerable</span>&lt;<span class="xref">System.Double</span>&gt;</td>
+        <td><span class="parametername">rawData</span></td>
+        <td><p>The raw data for the event.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><span class="parametername">statusText</span></td>
+        <td><p>The status text.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MESL.SqlRace.Domain.Event.html">Event</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="MESL_SqlRace_Domain_Event_CreateTransientEvent_System_Int32_System_String_System_Int64_System_Collections_Generic_IEnumerable_System_Double__System_String__remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>A transient event is held in memory for the lifetime of the session and is never persisted or exported.</p>
+</div>
   <a id="MESL_SqlRace_Domain_Event_Dispose_" data-uid="MESL.SqlRace.Domain.Event.Dispose*"></a>
   <h4 id="MESL_SqlRace_Domain_Event_Dispose" data-uid="MESL.SqlRace.Domain.Event.Dispose">Dispose()</h4>
   <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</p>

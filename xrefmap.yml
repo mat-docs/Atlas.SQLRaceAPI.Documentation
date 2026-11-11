@@ -1039,6 +1039,21 @@ references:
   commentId: Overload:MESL.SqlRace.Domain.Collections.EventCollection.AddEventData
   fullName: MESL.SqlRace.Domain.Collections.EventCollection.AddEventData
   nameWithType: EventCollection.AddEventData
+- uid: MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData(System.Int32,System.String,System.Int64,System.Collections.Generic.IList{System.Double},System.String)
+  name: AddTransientEventData(Int32, String, Int64, IList<Double>, String)
+  href: api/MESL.SqlRace.Domain.Collections.EventCollection.html#MESL_SqlRace_Domain_Collections_EventCollection_AddTransientEventData_System_Int32_System_String_System_Int64_System_Collections_Generic_IList_System_Double__System_String_
+  commentId: M:MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData(System.Int32,System.String,System.Int64,System.Collections.Generic.IList{System.Double},System.String)
+  name.vb: AddTransientEventData(Int32, String, Int64, IList(Of Double), String)
+  fullName: MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData(System.Int32, System.String, System.Int64, System.Collections.Generic.IList<System.Double>, System.String)
+  fullName.vb: MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData(System.Int32, System.String, System.Int64, System.Collections.Generic.IList(Of System.Double), System.String)
+  nameWithType: EventCollection.AddTransientEventData(Int32, String, Int64, IList<Double>, String)
+  nameWithType.vb: EventCollection.AddTransientEventData(Int32, String, Int64, IList(Of Double), String)
+- uid: MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData*
+  name: AddTransientEventData
+  href: api/MESL.SqlRace.Domain.Collections.EventCollection.html#MESL_SqlRace_Domain_Collections_EventCollection_AddTransientEventData_
+  commentId: Overload:MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData
+  fullName: MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData
+  nameWithType: EventCollection.AddTransientEventData
 - uid: MESL.SqlRace.Domain.Collections.EventCollection.Conversions
   name: Conversions
   href: api/MESL.SqlRace.Domain.Collections.EventCollection.html#MESL_SqlRace_Domain_Collections_EventCollection_Conversions
@@ -9052,6 +9067,21 @@ references:
   commentId: Overload:MESL.SqlRace.Domain.Event.ConvertedData
   fullName: MESL.SqlRace.Domain.Event.ConvertedData
   nameWithType: Event.ConvertedData
+- uid: MESL.SqlRace.Domain.Event.CreateTransientEvent(System.Int32,System.String,System.Int64,System.Collections.Generic.IEnumerable{System.Double},System.String)
+  name: CreateTransientEvent(Int32, String, Int64, IEnumerable<Double>, String)
+  href: api/MESL.SqlRace.Domain.Event.html#MESL_SqlRace_Domain_Event_CreateTransientEvent_System_Int32_System_String_System_Int64_System_Collections_Generic_IEnumerable_System_Double__System_String_
+  commentId: M:MESL.SqlRace.Domain.Event.CreateTransientEvent(System.Int32,System.String,System.Int64,System.Collections.Generic.IEnumerable{System.Double},System.String)
+  name.vb: CreateTransientEvent(Int32, String, Int64, IEnumerable(Of Double), String)
+  fullName: MESL.SqlRace.Domain.Event.CreateTransientEvent(System.Int32, System.String, System.Int64, System.Collections.Generic.IEnumerable<System.Double>, System.String)
+  fullName.vb: MESL.SqlRace.Domain.Event.CreateTransientEvent(System.Int32, System.String, System.Int64, System.Collections.Generic.IEnumerable(Of System.Double), System.String)
+  nameWithType: Event.CreateTransientEvent(Int32, String, Int64, IEnumerable<Double>, String)
+  nameWithType.vb: Event.CreateTransientEvent(Int32, String, Int64, IEnumerable(Of Double), String)
+- uid: MESL.SqlRace.Domain.Event.CreateTransientEvent*
+  name: CreateTransientEvent
+  href: api/MESL.SqlRace.Domain.Event.html#MESL_SqlRace_Domain_Event_CreateTransientEvent_
+  commentId: Overload:MESL.SqlRace.Domain.Event.CreateTransientEvent
+  fullName: MESL.SqlRace.Domain.Event.CreateTransientEvent
+  nameWithType: Event.CreateTransientEvent
 - uid: MESL.SqlRace.Domain.Event.Dispose
   name: Dispose()
   href: api/MESL.SqlRace.Domain.Event.html#MESL_SqlRace_Domain_Event_Dispose
@@ -9112,6 +9142,18 @@ references:
   commentId: Overload:MESL.SqlRace.Domain.Event.IsEditable
   fullName: MESL.SqlRace.Domain.Event.IsEditable
   nameWithType: Event.IsEditable
+- uid: MESL.SqlRace.Domain.Event.IsTransient
+  name: IsTransient
+  href: api/MESL.SqlRace.Domain.Event.html#MESL_SqlRace_Domain_Event_IsTransient
+  commentId: P:MESL.SqlRace.Domain.Event.IsTransient
+  fullName: MESL.SqlRace.Domain.Event.IsTransient
+  nameWithType: Event.IsTransient
+- uid: MESL.SqlRace.Domain.Event.IsTransient*
+  name: IsTransient
+  href: api/MESL.SqlRace.Domain.Event.html#MESL_SqlRace_Domain_Event_IsTransient_
+  commentId: Overload:MESL.SqlRace.Domain.Event.IsTransient
+  fullName: MESL.SqlRace.Domain.Event.IsTransient
+  nameWithType: Event.IsTransient
 - uid: MESL.SqlRace.Domain.Event.Key
   name: Key
   href: api/MESL.SqlRace.Domain.Event.html#MESL_SqlRace_Domain_Event_Key
@@ -9346,6 +9388,45 @@ references:
   commentId: Overload:MESL.SqlRace.Domain.Events.ISessionEventService.AddEventDefinition
   fullName: MESL.SqlRace.Domain.Events.ISessionEventService.AddEventDefinition
   nameWithType: ISessionEventService.AddEventDefinition
+- uid: MESL.SqlRace.Domain.Events.ISessionTransientEventService
+  name: ISessionTransientEventService
+  href: api/MESL.SqlRace.Domain.Events.ISessionTransientEventService.html
+  commentId: T:MESL.SqlRace.Domain.Events.ISessionTransientEventService
+  fullName: MESL.SqlRace.Domain.Events.ISessionTransientEventService
+  nameWithType: ISessionTransientEventService
+- uid: MESL.SqlRace.Domain.Events.ISessionTransientEventService.AddTransientEvent(MAT.OCS.Core.SessionKey,System.Int32,System.Int64,System.Collections.Generic.IEnumerable{System.Double})
+  name: AddTransientEvent(SessionKey, Int32, Int64, IEnumerable<Double>)
+  href: api/MESL.SqlRace.Domain.Events.ISessionTransientEventService.html#MESL_SqlRace_Domain_Events_ISessionTransientEventService_AddTransientEvent_MAT_OCS_Core_SessionKey_System_Int32_System_Int64_System_Collections_Generic_IEnumerable_System_Double__
+  commentId: M:MESL.SqlRace.Domain.Events.ISessionTransientEventService.AddTransientEvent(MAT.OCS.Core.SessionKey,System.Int32,System.Int64,System.Collections.Generic.IEnumerable{System.Double})
+  name.vb: AddTransientEvent(SessionKey, Int32, Int64, IEnumerable(Of Double))
+  fullName: MESL.SqlRace.Domain.Events.ISessionTransientEventService.AddTransientEvent(MAT.OCS.Core.SessionKey, System.Int32, System.Int64, System.Collections.Generic.IEnumerable<System.Double>)
+  fullName.vb: MESL.SqlRace.Domain.Events.ISessionTransientEventService.AddTransientEvent(MAT.OCS.Core.SessionKey, System.Int32, System.Int64, System.Collections.Generic.IEnumerable(Of System.Double))
+  nameWithType: ISessionTransientEventService.AddTransientEvent(SessionKey, Int32, Int64, IEnumerable<Double>)
+  nameWithType.vb: ISessionTransientEventService.AddTransientEvent(SessionKey, Int32, Int64, IEnumerable(Of Double))
+- uid: MESL.SqlRace.Domain.Events.ISessionTransientEventService.AddTransientEvent*
+  name: AddTransientEvent
+  href: api/MESL.SqlRace.Domain.Events.ISessionTransientEventService.html#MESL_SqlRace_Domain_Events_ISessionTransientEventService_AddTransientEvent_
+  commentId: Overload:MESL.SqlRace.Domain.Events.ISessionTransientEventService.AddTransientEvent
+  fullName: MESL.SqlRace.Domain.Events.ISessionTransientEventService.AddTransientEvent
+  nameWithType: ISessionTransientEventService.AddTransientEvent
+- uid: MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider
+  name: SessionTransientEventServiceProvider
+  href: api/MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.html
+  commentId: T:MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider
+  fullName: MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider
+  nameWithType: SessionTransientEventServiceProvider
+- uid: MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.SessionTransientEventService
+  name: SessionTransientEventService()
+  href: api/MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.html#MESL_SqlRace_Domain_Events_SessionTransientEventServiceProvider_SessionTransientEventService
+  commentId: M:MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.SessionTransientEventService
+  fullName: MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.SessionTransientEventService()
+  nameWithType: SessionTransientEventServiceProvider.SessionTransientEventService()
+- uid: MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.SessionTransientEventService*
+  name: SessionTransientEventService
+  href: api/MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.html#MESL_SqlRace_Domain_Events_SessionTransientEventServiceProvider_SessionTransientEventService_
+  commentId: Overload:MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.SessionTransientEventService
+  fullName: MESL.SqlRace.Domain.Events.SessionTransientEventServiceProvider.SessionTransientEventService
+  nameWithType: SessionTransientEventServiceProvider.SessionTransientEventService
 - uid: MESL.SqlRace.Domain.Exceptions
   name: MESL.SqlRace.Domain.Exceptions
   href: api/MESL.SqlRace.Domain.Exceptions.html

@@ -294,6 +294,61 @@
       </tr>
     </tbody>
   </table>
+  <a id="MESL_SqlRace_Domain_Collections_EventCollection_AddTransientEventData_" data-uid="MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData*"></a>
+  <h4 id="MESL_SqlRace_Domain_Collections_EventCollection_AddTransientEventData_System_Int32_System_String_System_Int64_System_Collections_Generic_IList_System_Double__System_String_" data-uid="MESL.SqlRace.Domain.Collections.EventCollection.AddTransientEventData(System.Int32,System.String,System.Int64,System.Collections.Generic.IList{System.Double},System.String)">AddTransientEventData(Int32, String, Int64, IList&lt;Double&gt;, String)</h4>
+  <div class="markdown level1 summary"><p>Adds transient event (instance) data to a session.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AddTransientEventData(int eventDefinitionKey, string groupName, long timeStamp, IList&lt;double&gt; rawData, string statusText = &quot;&quot;)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td><span class="parametername">eventDefinitionKey</span></td>
+        <td><p>The event definition key.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><span class="parametername">groupName</span></td>
+        <td><p>Name of the group.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Int64</span></td>
+        <td><span class="parametername">timeStamp</span></td>
+        <td><p>The time stamp.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IList</span>&lt;<span class="xref">System.Double</span>&gt;</td>
+        <td><span class="parametername">rawData</span></td>
+        <td><p>The raw data.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><span class="parametername">statusText</span></td>
+        <td><p>The status text.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 id="MESL_SqlRace_Domain_Collections_EventCollection_AddTransientEventData_System_Int32_System_String_System_Int64_System_Collections_Generic_IList_System_Double__System_String__remarks">Remarks</h5>
+  <div class="markdown level1 remarks"><p>Transient events are held in memory for the lifetime of the session and are never persisted to the
+session&apos;s data stream or exported.</p>
+</div>
   <a id="MESL_SqlRace_Domain_Collections_EventCollection_GetDisplayText_" data-uid="MESL.SqlRace.Domain.Collections.EventCollection.GetDisplayText*"></a>
   <h4 id="MESL_SqlRace_Domain_Collections_EventCollection_GetDisplayText_MESL_SqlRace_Domain_Event_" data-uid="MESL.SqlRace.Domain.Collections.EventCollection.GetDisplayText(MESL.SqlRace.Domain.Event)">GetDisplayText(Event)</h4>
   <div class="markdown level1 summary"><p>Gets the display text for a specific event.</p>
